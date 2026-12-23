@@ -1,0 +1,5 @@
+DocLens sample engineering reference
+SQLite FTS5 ranks lexical matches using BM25.
+The default search process does not require a language model.
+A deterministic extractive answer quotes passages and identifies their source locations.
+Optional model generation can combine retrieved documents into an answer, but citations should be checked.
